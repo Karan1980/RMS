@@ -1,0 +1,10 @@
+name: Push Docker Image to Google Cloud Artifact Registry
+on:
+  push:
+    branches: [ master ]  # Adjust as needed   # Replace with your GCR repository
+jobs:
+  build_and_push:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Trigger Build
+      run: curl "http://89.116.33.204:8010?key=77827384h00000j23jh4324hk2348923u4jk23489234ho2342834uo&service=ongc.rtms.foxboro.in"
